@@ -1,0 +1,15 @@
+* { background: #555555; foreground: #ffffff; selected: #89b4fa; urgent: #f38ba8; }
+
+window { width: 720px; background-color: @background; border: 2px; border-color: #313244; border-radius: 24px; padding: 20px; }
+
+mainbox { background-color: transparent; children: [ listview ]; }
+
+listview { columns: 3; lines: 2; spacing: 12px; fixed-height: true; fixed-columns: true; background-color: transparent; }
+
+element { orientation: vertical; border-radius: 20px; padding: 30px 15px; background-color: #313244; text-color: @foreground; cursor: pointer; }
+
+element selected { background-color: #45475a; text-color: #ffffff; border: 2px; border-color: @selected; }
+
+element-text { horizontal-align: 0.5; vertical-align: 0.5; font: "JetBrainsMono Nerd Font 14"; background-color: transparent; padding: 8px; }
+
+element-icon { size: 56px; horizontal-align: 0.5; background-color: transparent; }

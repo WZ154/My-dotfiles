@@ -1,0 +1,28 @@
+1794067268617	Sync.LogManager	DEBUG	Flushing file log
+1794067268620	Sync.LogManager	DEBUG	Log cleanup threshold time: 1793203268620
+1794067268621	Sync.LogManager	DEBUG	Done deleting files.
+1794067269823	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1794067271423	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1794067277838	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1794067277839	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1794067277840	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1794067277841	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1794067277844	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1794067277845	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1794067282356	Sync.SyncScheduler	DEBUG	Network link status changed to "up". Offline?: false
+1794067282357	Sync.SyncScheduler	DEBUG	Network link looks up. Syncing.
+1794067282359	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1794067282362	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1794067282363	Sync.Service	DEBUG	User-Agent: Firefox/159.0.1 (Linux x86_64) FxSync/1.161.0.20261105061836.desktop
+1794067282363	Sync.Service	INFO	Starting sync at 2026-11-07 10:01:22 in browser session ajaQLgpBswQS
+1794067282363	Sync.Service	DEBUG	In sync: should login.
+1794067282363	Sync.Service	INFO	User logged in successfully - verifying login.
+1794067282363	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState has no FxA user
+1794067282363	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1794067282363	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1794067282363	Sync.Service	DEBUG	Fetching unlocked auth state returned error.login.reason.no_username
+1794067282363	Sync.ErrorHandler	ERROR	Sync encountered a login error
+1794067282363	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1794067282363	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1794067282364	Sync.Service	DEBUG	Exception calling WrappedLock: Error: Login failed: error.login.reason.no_username(resource://services-sync/service.sys.mjs:1068:15) JS Stack trace: onNotify@service.sys.mjs:1068:15
+1794067282364	Sync.Service	DEBUG	Not syncing: login returned false.

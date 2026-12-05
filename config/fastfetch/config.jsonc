@@ -1,0 +1,38 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "source": "~/.config/fastfetch/ascii.txt",
+    "color": {
+      "1": "#aaffaa",
+      "2": "#aaffaa",
+    },
+  },
+
+  "color": {
+    "1": "green",
+    "2": "blue",
+  },
+
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "packages",
+    "shell",
+    "display",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "swap",
+    "disk",
+    "break",
+  ],
+}

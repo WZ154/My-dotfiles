@@ -1,0 +1,9 @@
+* {
+    background-color: #1e1e2e;
+    text-color: #cdd6f4;
+}
+
+window {
+    width: 650px;
+    background-color: @background;
+}
